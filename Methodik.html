@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- Bereitgestellte Meta-Tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="canonical" href="https://deinrechner.com/Methodik.html" />
+  <title>Methodik und Rechengenauigkeit | DeinRechner</title>
+  <meta name="description" content="So berechnet DeinRechner mathematische Ausdrücke. Mit Operatorrangfolge, Winkelmodus, Zahlenformat, Rundung und Fehlerbehandlung.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="DeinRechner">
+  <meta property="og:title" content="Methodik und Rechengenauigkeit | DeinRechner">
+  <meta property="og:description" content="So berechnet DeinRechner mathematische Ausdrücke. Mit Operatorrangfolge, Winkelmodus, Zahlenformat, Rundung und Fehlerbehandlung.">
+  <meta property="og:url" content="https://deinrechner.com/Methodik.html">
+  <meta property="og:image" content="https://deinrechner.com/img/android-chrome-512x512.webp">
+  <meta property="og:image:alt" content="DeinRechner">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="//www.googletagmanager.com">
+  <link rel="dns-prefetch" href="//www.google-analytics.com">
+  <link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
+  <!-- Icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Online Rechner">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.webp">
+  <link rel="icon" type="image/webp" sizes="32x32" href="/img/favicon-32x32.webp">
+  <link rel="icon" type="image/webp" sizes="16x16" href="/img/favicon-16x16.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="/img/android-chrome-192x192.webp">
+  <link rel="icon" type="image/webp" sizes="512x512" href="/img/android-chrome-512x512.webp">
+  <meta name="msapplication-TileImage" content="/img/apple-touch-icon.webp">
+
+
+    <link rel="stylesheet" href="/assest/layout-v2.css">
+
+
+
+
+<link rel="stylesheet" href="/assest/calculator-premium.css?v=2">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WYPC30VTZY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WYPC30VTZY');
+</script>
+
+
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6513748536654786"
+     crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://deinrechner.com/Methodik.html",
+  "url": "https://deinrechner.com/Methodik.html",
+  "name": "Methodik und Rechengenauigkeit | DeinRechner",
+  "description": "So berechnet DeinRechner mathematische Ausdrücke. Mit Operatorrangfolge, Winkelmodus, Zahlenformat, Rundung und Fehlerbehandlung.",
+  "inLanguage": "de",
+  "datePublished": "2025-09-09",
+  "dateModified": "2026-11-29",
+  "author": {
+    "@type": "Person",
+    "name": "Anit Kumar Tarafdar",
+    "email": "contactfordetailed@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "West Bengal",
+      "addressCountry": "IN"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Online Rechner",
+    "url": "https://deinrechner.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://deinrechner.com/img/logo.svg"
+    }
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://deinrechner.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Methodik und Genauigkeit",
+        "item": "https://deinrechner.com/Methodik.html"
+      }
+    ]
+  }
+}
+</script>
+
+<meta name="theme-color" content="#f6f7fb">
+</head>
+<body id="top" class="secondary-page bg-gray-50 min-h-screen">
+
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="logo" href="/" aria-label="DeinRechner Startseite"><span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01m6 0h.01M9 16h.01m6 0h.01"/></svg></span><span>DeinRechner</span></a>
+  <nav aria-label="Hauptnavigation"><a href="/#rechner">Taschenrechner</a><a href="/#weitere-rechner">Alle Rechner</a><a href="/Formeln.html">Formeln</a><a href="/Methodik.html" aria-current="page">Methodik</a></nav>
+</div></header>
+<nav class="wrap breadcrumbs" aria-label="Brotkrumennavigation"><a href="/">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Methodik und Genauigkeit</span></nav>
+<main id="inhalt">
+
+
+    <article class="bg-white rounded-2xl shadow p-6 md:p-8">
+      <h1 class="text-3xl font-bold text-gray-900 mb-2">Methodik und Genauigkeit</h1>
+      <p class="text-gray-700">
+        Diese Seite beschreibt, wie der Online Rechner rechnet, welche Genauigkeit zu erwarten ist, wie Randfälle behandelt werden und wie wir Qualität prüfen.
+      </p>
+
+      <h2 id="ziel" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">1. Ziel der Seite</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>Transparent machen, wie Berechnungen ablaufen</li>
+        <li>Grenzen und bekannte Abweichungen benennen</li>
+        <li>Tests und Qualitätssicherung dokumentieren</li>
+      </ul>
+
+      <h2 id="modell" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">2. Rechenmodell</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li><strong>Zahlenformat:</strong> JavaScript <em>Number</em>, IEEE-754 Double Precision (64-bit)</li>
+        <li><strong>Signifikante Stellen:</strong> typischerweise 15 bis 17 Stellen</li>
+        <li><strong>Maschinengenauigkeit:</strong> <code>ε = 2^-52 ≈ 2.22e-16</code></li>
+        <li><strong>Sicherer Ganzzahlbereich:</strong> <code>±(2^53 − 1) = ±9 007 199 254 740 991</code></li>
+        <li><strong>Umsetzung:</strong> eingebaute <code>Math</code>-Funktionen des Browsers</li>
+        <li><strong>Determinismus:</strong> Gleiche Eingaben liefern im selben Browser identische Ergebnisse</li>
+      </ul>
+      <p class="text-gray-700 mt-2">
+        Hinweis: Bei trigonometrischen Funktionen hängt die Genauigkeit der Argumentreduktion für sehr große Werte von der Browser-Implementierung ab. Für realistische Winkelbereiche ist das unkritisch.
+      </p>
+
+      <h2 id="eingabe-ausdruck" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">3. Eingabe, Ausdruck und Operatorrangfolge</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li><strong>Eingabewege:</strong> Buttons oder Tastatur (<code>0-9</code>, <code>+</code> <code>-</code> <code>*</code> <code>/</code> <code>(</code> <code>)</code> <code>.</code>, <code>Enter</code>)</li>
+        <li><strong>Ausdrucksaufbau:</strong> Der Rechner liest den Ausdruck aus dem Eingabefeld. Dezimalzahlen können mit Komma oder Punkt eingegeben werden.</li>
+        <li><strong>Rangfolge:</strong> Klammern → Potenzen → Multiplikation/Division/Modulo → Addition/Subtraktion</li>
+        <li><strong>Potenzen:</strong> <code>^</code> und <code>**</code> bedeuten Potenzieren. Verkettete Potenzen werden von rechts nach links ausgewertet.</li>
+        <li><strong>Klammern:</strong> Offene Klammern werden bei <em>=</em> automatisch geschlossen</li>
+        <li><strong>Auswertung:</strong> Der Rechner verarbeitet Zahlen, Konstanten, unterstützte Funktionen und Rechenzeichen nach festen Regeln.</li>
+      </ul>
+
+      <h2 id="winkelmodus" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">4. Winkelmodus</h2>
+      <p class="text-gray-700">
+        Umschaltbar zwischen Grad und Bogenmaß. Intern arbeiten die trigonometrischen Funktionen mit Radiant.
+      </p>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li><code>rad = deg × π / 180</code>, <code>deg = rad × 180 / π</code></li>
+        <li><strong>2nd-Modus:</strong> liefert die inversen Funktionen <code>asin</code>, <code>acos</code>, <code>atan</code> bzw. <code>asinh</code>, <code>acosh</code>, <code>atanh</code></li>
+        <li><strong>Domänen:</strong> für <code>asin</code> und <code>acos</code> gilt Eingabe in <code>[-1, 1]</code></li>
+      </ul>
+
+      <h2 id="funktionen" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">5. Funktionen im Detail</h2>
+
+      <div class="bg-gray-50 rounded-xl p-4 mb-4">
+        <h3 class="font-semibold text-gray-900 mb-1">5.1 Grundrechenarten und Potenzen</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li>Addition, Subtraktion, Multiplikation, Division</li>
+          <li>Potenzen <code>x^y</code>, Quadrate <code>x²</code>, Kuben <code>x³</code></li>
+          <li>Wurzeln <code>√x</code>, <code>³√x</code>. <code>root(x; y)</code> zieht die y-te Wurzel aus x</li>
+          <li>Kehrwert <code>1/x</code></li>
+        </ul>
+      </div>
+
+      <div class="bg-gray-50 rounded-xl p-4 mb-4">
+        <h3 class="font-semibold text-gray-900 mb-1">5.2 Logarithmen und Exponentialfunktionen</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li><code>ln(x)</code> für natürliche Logarithmen, <code>log(x)</code> Basis 10</li>
+          <li><code>e^x</code> und <code>10^x</code></li>
+          <li>Allgemein gilt <code>log_b(a) = ln(a)/ln(b)</code></li>
+        </ul>
+      </div>
+
+      <div class="bg-gray-50 rounded-xl p-4 mb-4">
+        <h3 class="font-semibold text-gray-900 mb-1">5.3 Trigonometrie</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li><code>sin</code>, <code>cos</code>, <code>tan</code> sowie <code>sec = 1/cos</code>, <code>csc = 1/sin</code>, <code>cot = 1/tan</code></li>
+          <li>Inverse im 2nd-Modus: <code>asin</code>, <code>acos</code>, <code>atan</code></li>
+          <li>Hyperbolische Funktionen: <code>sinh</code>, <code>cosh</code>, <code>tanh</code> und inverse</li>
+        </ul>
+      </div>
+
+      <div class="bg-gray-50 rounded-xl p-4 mb-4">
+        <h3 class="font-semibold text-gray-900 mb-1">5.4 Weitere Funktionen</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li>Betrag <code>|x|</code>, <code>⌊x⌋</code>, <code>⌈x⌉</code></li>
+          <li>Modulo <code>a mod b</code> gibt den Rest mit dem Vorzeichen von <code>a</code>. <code>x%</code> entspricht <code>x/100</code>.</li>
+          <li>Fakultät <code>n!</code> für ganze <code>n ≥ 0</code> bis <code>170!</code> endlich, ab <code>171!</code> Überlauf</li>
+          <li>Speicher: <code>MC</code>, <code>MR</code>, <code>M+</code>, <code>M-</code>, <code>MS</code></li>
+          <li>Zufallszahl: <code>Rand</code> nutzt <code>Math.random()</code> im Intervall <code>[0, 1)</code>, nicht kryptografisch sicher</li>
+          <li><strong>Kombinatorik:</strong> <code>nCr(n; r)</code> berechnet Auswahlen ohne Reihenfolge, <code>nPr(n; r)</code> Anordnungen mit Reihenfolge. Der Rechner verwendet Produkte für <code>n!/(r!(n−r)!)</code> und <code>n!/(n−r)!</code>.</li>
+        </ul>
+      </div>
+
+      <h2 id="anzeigenformat" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">6. Anzeigeformat und Rundung</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>Formatierung über <code>Intl.NumberFormat('de-DE')</code></li>
+        <li>Bis zu 12 signifikante Stellen, keine überflüssigen Endnullen</li>
+        <li>Automatische wissenschaftliche Notation bei <code>|x| ≥ 1e12</code> oder <code>|x| &lt; 1e-8</code> (außer <code>0</code>)</li>
+        <li>Das Eingabefeld erhält die eingegebene Schreibweise.</li>
+      </ul>
+
+      <h2 id="domänen-fehler" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">7. Domänen und Fehlerbehandlung</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li><code>ln(x)</code>, <code>log(x)</code> nur für <code>x &gt; 0</code></li>
+        <li><code>√(negativ)</code> und <code>x^(nicht-ganzzahlig)</code> mit negativem <code>x</code> sind im Reellen nicht definiert</li>
+        <li><code>tan(90° + k·180°)</code> nicht definiert</li>
+        <li>Division durch 0 zeigt eine Fehlermeldung.</li>
+        <li>Zu große oder nicht reelle Ergebnisse zeigen eine Fehlermeldung.</li>
+        <li>Eine negative Null wird als 0 angezeigt.</li>
+      </ul>
+
+      <h2 id="genauigkeit" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">8. Erwartete Genauigkeit</h2>
+      <p class="text-gray-700">
+        Die Rechengenauigkeit folgt der Double-Precision-Arithmetik. Praktisch sind 15 bis 17 gültige Stellen erreichbar. 
+        Rundungsfehler können bei Operationen wie <code>0.1 + 0.2</code> sichtbar werden. 
+        Bei sehr großen Winkeln kann die Genauigkeit trigonometrischer Funktionen abnehmen.
+      </p>
+      <div class="overflow-x-auto mt-3">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-gray-50 text-gray-600">
+            <tr>
+              <th class="py-2 px-3">Bereich</th>
+              <th class="py-2 px-3">Erwartung</th>
+              <th class="py-2 px-3">Hinweis</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-800">
+            <tr>
+              <td class="py-2 px-3">Grundrechenarten</td>
+              <td class="py-2 px-3">≤ 1–2 ULP Fehler</td>
+              <td class="py-2 px-3">ULP abhängig vom Zahlenbereich</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3">Potenzen/Wurzeln</td>
+              <td class="py-2 px-3">gute Genauigkeit</td>
+              <td class="py-2 px-3">Achtung bei negativen Basen</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3">Log/Exp</td>
+              <td class="py-2 px-3">hoch im normalen Bereich</td>
+              <td class="py-2 px-3">Domänengrenzen beachten</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3">Trigonometrie</td>
+              <td class="py-2 px-3">hoch bei moderaten Winkeln</td>
+              <td class="py-2 px-3">Große Winkel können schlechter werden</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3">Fakultät</td>
+              <td class="py-2 px-3">exakt bis 20!, endlich bis 170!</td>
+              <td class="py-2 px-3">ab 171! Überlauf</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="leistung" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">9. Leistung und Stabilität</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>Alle Berechnungen laufen lokal im Browser</li>
+        <li>Keine Netzwerklatenz bei Rechenoperationen</li>
+        <li>Layout mit festen Schaltflächen für stabile Anzeige</li>
+      </ul>
+
+      <h2 id="tests" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">10. Tests und Qualitätssicherung</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-gray-50 rounded-xl p-4">
+          <h3 class="font-semibold text-gray-900 mb-1">10.1 Funktions-Checks</h3>
+          <ul class="list-disc list-inside text-gray-700 space-y-1">
+            <li>Identitäten: <code>ln(e)=1</code>, <code>log(1000)=3</code>, <code>sin(30°)=0.5</code></li>
+            <li>Inverse Paare: <code>sin(asin(x)) ≈ x</code>, <code>exp(ln(x)) = x</code></li>
+            <li>Kantenwerte: <code>tan(90°)</code> Fehler, <code>1/0</code> Fehler</li>
+            <li>Rundungen: Anzeige vs. interner Wert</li>
+          </ul>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-4">
+          <h3 class="font-semibold text-gray-900 mb-1">10.2 Reproduzierbarkeit</h3>
+          <ul class="list-disc list-inside text-gray-700 space-y-1">
+            <li>Gleiche Eingaben liefern gleiche Ergebnisse</li>
+            <li>Tests in aktuellen Browsern (Chromium, Firefox, Safari)</li>
+            <li>Vergleich mit Referenzwerten aus MDN Math und NIST DLMF</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 id="bekannte-grenzen" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">11. Bekannte Grenzen</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>Gleitkommaartefakte wie <code>0.1 + 0.2 = 0.30000000000000004</code></li>
+        <li>Große Winkel in Trigonometrie können Genauigkeit verlieren</li>
+        <li><code>Math.random()</code> ist nicht kryptografisch sicher</li>
+        <li>Kombinatorik-Tasten sind vorgesehen, aber noch nicht aktiv</li>
+      </ul>
+
+      <h2 id="sicherheit-datenschutz" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">12. Sicherheit und Datenschutz</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>Recheneingaben bleiben lokal im Browser</li>
+        <li>Keine Übermittlung der Recheninhalte an Server</li>
+        <li>Siehe auch <a href="/Datenschutzrichtlinie.html" class="text-blue-700 underline">Datenschutz</a></li>
+      </ul>
+
+      <h2 id="aenderungen" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">13. Änderungen und Versionierung</h2>
+      <p class="text-gray-700">
+        Wir pflegen Änderungen transparent. Wichtige Anpassungen werden hier vermerkt.
+      </p>
+      <div class="overflow-x-auto mt-3">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-gray-50 text-gray-600">
+            <tr>
+              <th class="py-2 px-3">Version</th>
+              <th class="py-2 px-3">Datum</th>
+              <th class="py-2 px-3">Änderungen</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-800">
+            <tr>
+              <td class="py-2 px-3">v1.0.0</td>
+              <td class="py-2 px-3"><time datetime="2025-09-09">09.09.2025</time></td>
+              <td class="py-2 px-3">Erstveröffentlichung der Methodik-Seite</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="kontakt" class="text-2xl font-semibold text-gray-900 mt-8 mb-2">14. Kontakt</h2>
+      <p class="text-gray-700">
+        Autor und Betreiber: Anit Kumar Tarafdar, West Bengal, Indien. 
+        Kontakt: <a href="mailto:contactfordetailed@gmail.com" class="text-blue-700 underline">contactfordetailed@gmail.com</a>
+      </p>
+
+      <p class="text-gray-500 text-sm mt-6">
+        Stand: <time datetime="2025-09-09">09.09.2025</time>
+      </p>
+    </article>
+
+
+
+    </main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="logo" href="/" aria-label="DeinRechner Startseite"><span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01m6 0h.01M9 16h.01m6 0h.01"/></svg></span><span>DeinRechner</span></a>
+    <nav aria-label="Rechner und Formeln"><a href="/Grafikrechner.html">Grafikrechner</a><a href="/gleichungsloeser.html">Gleichungslöser</a><a href="/Einheitenrechner.html">Einheitenrechner</a><a href="/Komplexzahlen-rechner.html">Komplexzahlen-Rechner</a><a href="/Wahrscheinlichkeitsrechner.html">Wahrscheinlichkeitsrechner</a><a href="/Formeln.html">Formelsammlung</a></nav>
+    <nav aria-label="Informationen und Rechtliches"><a href="/Autor.html">Autor</a><a href="/Barrierefreiheit.html">Barrierefreiheit</a><a href="/Datenschutzrichtlinie.html">Datenschutz</a><a href="/Impressum.html">Impressum</a><a href="/Kontakt.html">Kontakt</a><a href="/Methodik.html">Methodik und Genauigkeit</a><a href="/Nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="/Wer-sind-wir.html">Über uns</a><a href="/tastenkuerzel.html">Tastenkürzel und FAQ</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>

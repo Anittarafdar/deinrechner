@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <link rel="canonical" href="https://deinrechner.com/Einheitenrechner.html" />
+  <title>Einheitenrechner online – Maßeinheiten umrechnen | DeinRechner</title>
+  <meta name="description" content="Rechne Maßeinheiten wie Kilometer in Meter, Kilogramm in Gramm, Celsius in Fahrenheit und km/h in m/s um. Mit einstellbarer Rundung.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="DeinRechner">
+  <meta property="og:title" content="Einheitenrechner online – Maßeinheiten umrechnen | DeinRechner">
+  <meta property="og:description" content="Rechne Maßeinheiten wie Kilometer in Meter, Kilogramm in Gramm, Celsius in Fahrenheit und km/h in m/s um. Mit einstellbarer Rundung.">
+  <meta property="og:url" content="https://deinrechner.com/Einheitenrechner.html">
+  <meta property="og:image" content="https://deinrechner.com/img/android-chrome-512x512.webp">
+  <meta property="og:image:alt" content="DeinRechner">
+  <meta name="twitter:card" content="summary">
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="//www.googletagmanager.com">
+  <link rel="dns-prefetch" href="//www.google-analytics.com">
+  <link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
+  <!-- Icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Online Rechner">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.webp">
+  <link rel="icon" type="image/webp" sizes="32x32" href="/img/favicon-32x32.webp">
+  <link rel="icon" type="image/webp" sizes="16x16" href="/img/favicon-16x16.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="/img/android-chrome-192x192.webp">
+  <link rel="icon" type="image/webp" sizes="512x512" href="/img/android-chrome-512x512.webp">
+  <meta name="msapplication-TileImage" content="/img/apple-touch-icon.webp">
+
+
+    <link rel="stylesheet" href="/assest/layout-v2.css">
+
+
+
+
+  <style>
+    .card { background:#fff; border-radius:1rem; box-shadow:0 10px 20px -10px rgba(0,0,0,.15); }
+    .panel { background:#fff; border-radius:.75rem; border:1px solid #e5e7eb; }
+    .btn{padding:.5rem .75rem;border-radius:.5rem;font-weight:600;font-size:.875rem;color:#fff;background:#2563eb;transition:transform .05s,background .2s}
+    .btn:hover{background:#1d4ed8}
+    .btn:active{transform:scale(.97)}
+    .btn.secondary{background:#1f2937}
+    .btn.secondary:hover{background:#111827}
+    .btn.ghost{background:#fff;color:#111827;border:1px solid #d1d5db}
+    .btn.ghost:hover{background:#f9fafb}
+    .btn.bad { background:#dc2626; }
+    .btn.bad:hover { background:#b91c1c; }
+    .badge{display:inline-flex;align-items:center;padding:.125rem .5rem;border-radius:.375rem;font-size:.75rem;font-weight:500;background:#f3f4f6;color:#374151}
+    .row{display:flex;align-items:center;gap:.5rem}
+    .ctrl{border:1px solid #d1d5db;border-radius:.5rem;padding:.5rem .5rem;font-size:.875rem;width:100%}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .hint{font-size:.75rem;color:#6b7280}
+    .copy{cursor:pointer;color:#2563eb}
+    .copy:hover{text-decoration:underline}
+    .table { width:100%; border-collapse:separate; border-spacing:0; }
+    .table thead th { text-align:left; font-weight:600; color:#111827; border-bottom:1px solid #e5e7eb; padding:.5rem .5rem; }
+    .table tbody td { border-bottom:1px solid #f3f4f6; padding:.5rem .5rem; color:#374151; }
+    .unit-tag { font-size:.75rem; background:#eef2ff; color:#3730a3; padding:.125rem .375rem; border-radius:.375rem; }
+    .toast { position:fixed; left:50%; bottom:16px; transform:translateX(-50%); background:#111827; color:#fff; padding:.5rem .75rem; border-radius:.5rem; font-size:.875rem; box-shadow:0 10px 20px -10px rgba(0,0,0,.4); opacity:0; pointer-events:none; transition:opacity .2s ease; }
+    .toast.show { opacity:1; }
+  </style>
+
+
+<link rel="stylesheet" href="/assest/calculator-premium.css?v=2">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WYPC30VTZY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WYPC30VTZY');
+</script>
+
+
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6513748536654786"
+     crossorigin="anonymous"></script>
+
+<script src="https://cmp.gatekeeperconsent.com/min.js" data-cfasync="false"></script>
+<script src="https://the.gatekeeperconsent.com/cmp.min.js" data-cfasync="false"></script>
+<script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+<script>
+    window.ezstandalone = window.ezstandalone || {};
+    ezstandalone.cmd = ezstandalone.cmd || [];
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Startseite",
+      "item": "https://deinrechner.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Einheitenrechner",
+      "item": "https://deinrechner.com/Einheitenrechner.html"
+    }
+  ]
+}
+</script>
+<meta name="theme-color" content="#f6f7fb">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Einheitenrechner",
+  "url": "https://deinrechner.com/Einheitenrechner.html",
+  "operatingSystem": "Web",
+  "inLanguage": "de-DE",
+  "applicationCategory": "EducationalApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR"
+  }
+}
+</script>
+</head>
+<body id="top" class="secondary-page bg-gray-50 min-h-screen">
+
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="logo" href="/" aria-label="DeinRechner Startseite"><span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01m6 0h.01M9 16h.01m6 0h.01"/></svg></span><span>DeinRechner</span></a>
+  <nav aria-label="Hauptnavigation"><a href="/#rechner">Taschenrechner</a><a href="/#weitere-rechner">Alle Rechner</a><a href="/Formeln.html">Formeln</a><a href="/Methodik.html">Methodik</a></nav>
+</div></header>
+<nav class="wrap breadcrumbs" aria-label="Brotkrumennavigation"><a href="/">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Einheitenrechner</span></nav>
+
+
+  <main id="inhalt" class="container mx-auto px-4 py-8">
+    <!-- Hero -->
+    <div class="tool-intro"><h1>Einheiten online umrechnen</h1><p>Wandle Maßeinheiten für Länge, Masse, Temperatur, Geschwindigkeit und weitere Größen um.</p></div>
+
+    <!-- ===== Tool first ===== -->
+    <section class="panel p-4 mb-6">
+      <h2 class="text-lg font-semibold text-gray-800 mb-2">Umrechnung</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <label class="text-sm text-gray-700">Größe
+          <select id="category" class="ctrl mt-1"></select>
+        </label>
+        <label class="text-sm text-gray-700">Nachkommastellen
+          <input id="decimals" type="number" min="0" max="12" value="4" class="ctrl mt-1">
+        </label>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+        <label class="text-sm text-gray-700">Wert
+          <input id="value" inputmode="decimal" placeholder="z. B. 12,5" class="ctrl mt-1" />
+        </label>
+        <div></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+        <label class="text-sm text-gray-700">Von Einheit
+          <select id="fromUnit" class="ctrl mt-1"></select>
+        </label>
+        <label class="text-sm text-gray-700">Nach Einheit
+          <select id="toUnit" class="ctrl mt-1"></select>
+        </label>
+      </div>
+
+      <div class="row mt-3">
+        <button id="swap" class="btn ghost" title="Einheiten tauschen">Tauschen ↔</button>
+        <button id="convert" class="btn" title="Umrechnen">Umrechnen</button>
+        <button id="clear" class="btn bad" title="Eingaben löschen">Löschen</button>
+      </div>
+
+      <p class="hint mt-2">Hinweis: Dezimaltrennzeichen werden automatisch erkannt (Punkt oder Komma).</p>
+
+      <div class="mt-4 p-3 rounded bg-gray-50 border border-gray-200">
+        <div class="text-sm text-gray-600">Ergebnis</div>
+        <div id="result" class="text-xl font-semibold text-gray-900 mt-1" aria-live="polite">–</div>
+        <div class="hint mt-1 flex items-center gap-2">
+          <span id="result-raw" class="mono flex-1"></span>
+          <button class="copy text-sm" id="copy-result" type="button" aria-live="polite">Kopieren</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel p-4 mb-6">
+      <h2 class="text-lg font-semibold text-gray-800 mb-2">Schnell-Umrechnungen</h2>
+      <p class="hint mb-2">Gleiche Größe, andere Ziel-Einheiten (Top-Auswahl). Zum Kopieren auf den Wert klicken.</p>
+      <div class="overflow-x-auto">
+        <table class="table" id="quick-table" aria-live="polite">
+          <thead>
+            <tr><th>Einheit</th><th>Wert</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel p-4 mb-10">
+      <h2 class="text-lg font-semibold text-gray-800 mb-2">Verlauf</h2>
+      <div id="history" class="space-y-2 text-sm" aria-live="polite"></div>
+      <div class="row mt-2">
+        <button id="clear-history" class="btn ghost">Verlauf leeren</button>
+      </div>
+    </section>
+
+    <!-- ===== Info sections after tool ===== -->
+    <section class="card p-6 mb-6">
+      <h2 class="text-xl font-semibold text-gray-800">SI-Präfixe (Basis 10)</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3 text-gray-700">
+        <div><span class="unit-tag">k</span> Kilo 10³ • <span class="unit-tag">M</span> Mega 10⁶ • <span class="unit-tag">G</span> Giga 10⁹</div>
+        <div><span class="unit-tag">m</span> Milli 10⁻³ • <span class="unit-tag">µ</span> Mikro 10⁻⁶ • <span class="unit-tag">n</span> Nano 10⁻⁹</div>
+        <div><span class="unit-tag">T</span> Tera 10¹² • <span class="unit-tag">p</span> Piko 10⁻¹²</div>
+      </div>
+      <p class="hint mt-2">Binäre Datenpräfixe: KiB=2¹⁰, MiB=2²⁰, GiB=2³⁰ (1024er-Basis).</p>
+    </section>
+
+    <section class="card p-6 mb-6">
+      <h2 class="text-xl font-semibold text-gray-800">Hinweise zur Genauigkeit</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Multiplikative Umrechnungen nutzen definierte Faktoren (z. B. 1 in = 25,4 mm).</li>
+        <li>Temperatur ist affine Umrechnung: Offsets <em>und</em> Faktoren (z. B. °C ↔ K, °F ↔ °C).</li>
+        <li>Darstellung standardmäßig mit bis zu 4 Nachkommastellen. Rundeinstellungen anpassbar.</li>
+      </ul>
+      <p class="text-sm text-gray-500 mt-2">Tipp: Für Formeln siehe <a href="/Formeln.html" class="text-blue-700 hover:underline">Formeln</a>.</p>
+    </section>
+
+    <section class="panel p-4 mb-6">
+      <h2 class="text-lg font-semibold text-gray-800">Über diesen Einheitenrechner</h2>
+      <p class="text-gray-700 mt-2">
+        Berechnung lokal im Browser in JavaScript. Faktoren nach SI (BIPM), NIST und gängigen technischen Referenzen. Keine Serverübertragung.
+      </p>
+      <ul class="list-disc list-inside text-gray-700 mt-2">
+        <li>Methodik: Jede Größe hat eine Basiseinheit; Umrechnung erfolgt über diese Basis (oder spezielle Affin-Abbildungen bei Temperatur).</li>
+        <li>Genauigkeit: Konstanten nach Definition (z. B. Zoll, Meile, atm). Darstellung kann Rundung/Formatierung enthalten.</li>
+        <li>Datenschutz: Keine Speicherung außerhalb Ihres Geräts. Verlauf bleibt lokal in diesem Tab.</li>
+      </ul>
+      <p class="text-sm text-gray-500 mt-2">Version 1.0 • Zuletzt aktualisiert: <time datetime="2025-09-09">09.09.2025</time></p>
+    </section>
+
+    <section class="panel p-4 mb-6" id="faq">
+      <h2 class="text-lg font-semibold text-gray-800">FAQ</h2>
+      <details class="mt-2">
+        <summary class="font-medium text-gray-800">Wie genau sind die Umrechnungen?</summary>
+        <p class="text-gray-700 mt-2">Multiplikativ exakt; Temperatur affine Umrechnung. Ausgabe wird nach Ihren Dezimalstellen gerundet.</p>
+      </details>
+      <details class="mt-2">
+        <summary class="font-medium text-gray-800">Warum unterscheiden sich Bytes (KB) und Kibibytes (KiB)?</summary>
+        <p class="text-gray-700 mt-2">KB=1000 B nach SI. KiB=1024 B nach IEC. Beide sind auswählbar.</p>
+      </details>
+      <details class="mt-2">
+        <summary class="font-medium text-gray-800">Wer steht hinter dem Tool?</summary>
+        <p class="text-gray-700 mt-2">DeinRechner, Team Mathematik & Entwicklung. Kontakt im Impressum.</p>
+      </details>
+    </section>
+
+    <section class="panel p-4 mb-6">
+      <h2 class="text-lg font-semibold text-gray-800">Quellen</h2>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>BIPM – SI-Broschüre (Einheiten-Definitionen)</li>
+        <li>NIST (technische Referenzen, Konstanten)</li>
+        <li>IEC Präfixe für binäre Einheiten (KiB, MiB, …)</li>
+      </ul>
+    </section>
+
+    <div class="text-sm text-gray-500 mt-6 text-center">
+      Herausgeber: DeinRechner • Autor: Team Mathematik & Entwicklung •
+      <a href="/Impressum.html" class="text-blue-700 hover:underline">Impressum</a> •
+      <a href="/Datenschutzrichtlinie.html" class="text-blue-700 hover:underline">Datenschutz</a>
+    </div>
+  
+<section class="section-block guide support-guide"><h2>Rechenbeispiele</h2><div class="guide-grid"><article><h3>Kilometer in Meter</h3><p>Wähle Länge, gib <code>2,5</code> ein und stelle die Einheiten auf Kilometer und Meter. 2,5 km × 1.000 ergibt 2.500 m.</p></article><article><h3>Celsius in Fahrenheit</h3><p>Wähle Temperatur, gib <code>20</code> ein und rechne von °C in °F um. Die Formel lautet 20 × 9 ÷ 5 + 32. Das ergibt 68 °F.</p></article></div><h2>Passende Rechner und Hilfen</h2><div class="guide-links"><a href="/#rechner">Wissenschaftlicher Taschenrechner</a><a href="/Formeln.html">Formelsammlung</a><a href="/Methodik.html">Methodik und Genauigkeit</a></div></section>
+</main>
+
+
+    <footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="logo" href="/" aria-label="DeinRechner Startseite"><span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01m6 0h.01M9 16h.01m6 0h.01"/></svg></span><span>DeinRechner</span></a>
+    <nav aria-label="Rechner und Formeln"><a href="/Grafikrechner.html">Grafikrechner</a><a href="/gleichungsloeser.html">Gleichungslöser</a><a href="/Einheitenrechner.html">Einheitenrechner</a><a href="/Komplexzahlen-rechner.html">Komplexzahlen-Rechner</a><a href="/Wahrscheinlichkeitsrechner.html">Wahrscheinlichkeitsrechner</a><a href="/Formeln.html">Formelsammlung</a></nav>
+    <nav aria-label="Informationen und Rechtliches"><a href="/Autor.html">Autor</a><a href="/Barrierefreiheit.html">Barrierefreiheit</a><a href="/Datenschutzrichtlinie.html">Datenschutz</a><a href="/Impressum.html">Impressum</a><a href="/Kontakt.html">Kontakt</a><a href="/Methodik.html">Methodik und Genauigkeit</a><a href="/Nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="/Wer-sind-wir.html">Über uns</a><a href="/tastenkuerzel.html">Tastenkürzel und FAQ</a></nav>
+  </div>
+</footer>
+
+
+
+
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Kopiert</div>
+
+<script src="/assest/Einheitenrechner.js" defer></script>
+</body>
+</html>

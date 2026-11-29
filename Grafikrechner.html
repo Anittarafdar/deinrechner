@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="canonical" href="https://deinrechner.com/Grafikrechner.html" />
+  <title>Grafikrechner online – Funktionen zeichnen | DeinRechner</title>
+  <meta name="description" content="Zeichne Funktionen online und bestimme Nullstellen, Schnittpunkte und Tangenten. Passe den sichtbaren Bereich an und exportiere den Graphen als PNG.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="DeinRechner">
+  <meta property="og:title" content="Grafikrechner online – Funktionen zeichnen | DeinRechner">
+  <meta property="og:description" content="Zeichne Funktionen online und bestimme Nullstellen, Schnittpunkte und Tangenten. Passe den sichtbaren Bereich an und exportiere den Graphen als PNG.">
+  <meta property="og:url" content="https://deinrechner.com/Grafikrechner.html">
+  <meta property="og:image" content="https://deinrechner.com/img/android-chrome-512x512.webp">
+  <meta property="og:image:alt" content="DeinRechner">
+  <meta name="twitter:card" content="summary">
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="//www.googletagmanager.com">
+  <link rel="dns-prefetch" href="//www.google-analytics.com">
+  <link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
+  <!-- Icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Online Rechner">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.webp">
+  <link rel="icon" type="image/webp" sizes="32x32" href="/img/favicon-32x32.webp">
+  <link rel="icon" type="image/webp" sizes="16x16" href="/img/favicon-16x16.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="/img/android-chrome-192x192.webp">
+  <link rel="icon" type="image/webp" sizes="512x512" href="/img/android-chrome-512x512.webp">
+  <meta name="msapplication-TileImage" content="/img/apple-touch-icon.webp">
+
+
+    <link rel="stylesheet" href="/assest/layout-v2.css">
+
+
+
+
+  <style>
+    .card { background: #fff; border-radius: 1rem; box-shadow: 0 10px 20px -10px rgba(0,0,0,.15); }
+    .panel { background: #fff; border-radius: .75rem; border: 1px solid #e5e7eb; }
+    .btn { padding:.5rem .75rem; border-radius:.5rem; background:#2563eb; color:white; font-size:.875rem; font-weight:600; transition:transform .1s, background .2s; }
+    .btn:active { transform:scale(.98); }
+    .btn.secondary:hover { background:#151429; }
+    .btn.ghost:hover { background:#f5f3fb; }
+    .btn.secondary { background:#25243b; }
+    .btn.ghost { background:#fff; color:#25243b; border:1px solid #d1d5db; }
+    .badge { display:inline-flex; align-items:center; padding:.125rem .5rem; border-radius:.375rem; font-size:.75rem; font-weight:500; background:#f1edf9; color:#40365b; }
+    .row { display:flex; align-items:center; gap:.5rem; min-width:0; }
+    .ctrl { width:100%; border:1px solid #d1d5db; border-radius:.5rem; padding:.5rem; font-size:.875rem; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .hint { font-size:.75rem; color:#65657b; }
+    canvas { touch-action: none; }
+    .color-dot { width: 14px; height: 14px; border-radius: 9999px; display: inline-block; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.15); }
+  </style>
+
+<link rel="preload" href="/assest/inter-latin-v20.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assest/calculator-premium.css?v=2">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WYPC30VTZY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WYPC30VTZY');
+</script>
+
+
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6513748536654786"
+     crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Grafikrechner online – Funktionen zeichnen | DeinRechner",
+  "url": "https://deinrechner.com/Grafikrechner.html",
+  "inLanguage": "de",
+  "description": "Zeichne Funktionen online und bestimme Nullstellen, Schnittpunkte und Tangenten. Passe den sichtbaren Bereich an und exportiere den Graphen als PNG.",
+  "datePublished": "2025-09-09",
+  "dateModified": "2025-09-09",
+  "author": {
+    "@type": "Person",
+    "name": "Anit Kumar Tarafdar"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DeinRechner",
+    "url": "https://deinrechner.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://deinrechner.com/img/logo.svg",
+      "width": 56,
+      "height": 56
+    }
+  },
+  "mainEntity": {
+    "@type": "SoftwareApplication",
+    "name": "Grafikrechner",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "featureList": [
+      "Funktionen plotten",
+      "Mehrere Funktionen gleichzeitig",
+      "Zoom & Pan",
+      "Spur anzeigen",
+      "Nullstellen berechnen",
+      "Schnittpunkte erkennen",
+      "Tangente zeichnen",
+      "Export als PNG",
+      "Berechnung lokal im Browser",
+      "Winkelmodus: Deg/Rad",
+      "Ableitungen: numerisch mit zentrierter Differenz",
+      "Nullstellen: Bisektion"
+    ]
+  },
+  "license": "https://deinrechner.com/Nutzungsbedingungen.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "DeinRechner",
+    "url": "https://deinrechner.com"
+  }
+}
+</script>
+<script src="https://cmp.gatekeeperconsent.com/min.js" data-cfasync="false"></script>
+<script src="https://the.gatekeeperconsent.com/cmp.min.js" data-cfasync="false"></script>
+<script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+<script>
+    window.ezstandalone = window.ezstandalone || {};
+    ezstandalone.cmd = ezstandalone.cmd || [];
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Startseite",
+      "item": "https://deinrechner.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Grafikrechner",
+      "item": "https://deinrechner.com/Grafikrechner.html"
+    }
+  ]
+}
+</script>
+<meta name="theme-color" content="#f6f7fb">
+</head>
+<body id="top" class="secondary-page bg-gray-50 min-h-screen">
+
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="logo" href="/" aria-label="DeinRechner Startseite"><span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01m6 0h.01M9 16h.01m6 0h.01"/></svg></span><span>DeinRechner</span></a>
+  <nav aria-label="Hauptnavigation"><a href="/#rechner">Taschenrechner</a><a href="/#weitere-rechner">Alle Rechner</a><a href="/Formeln.html">Formeln</a><a href="/Methodik.html">Methodik</a></nav>
+</div></header>
+<nav class="wrap breadcrumbs" aria-label="Brotkrumennavigation"><a href="/">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Grafikrechner</span></nav>
+
+
+
+
+  <main id="inhalt" class="container mx-auto px-4 py-8">
+    <div class="tool-intro"><h1>Zeichne Funktionsgraphen online</h1><p>Gib eine oder mehrere Funktionen ein. Untersuche Nullstellen, Schnittpunkte und Tangenten oder exportiere deinen Graphen als PNG.</p></div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- Linke Steuerleiste -->
+      <aside class="lg:col-span-4 space-y-6">
+        <!-- Funktionsliste -->
+        <section class="panel p-4">
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="text-lg font-semibold text-gray-800">Funktionen</h2>
+            <div class="flex items-center gap-2">
+              <button id="add-fn" class="btn ghost">+ Zeile</button>
+              <button id="plot-all" class="btn">Plotten</button>
+            </div>
+          </div>
+          <p class="hint mb-3">Beispiele: <span class="mono">sin(x)</span>, <span class="mono">x^2/10</span>, <span class="mono">exp(-x^2)*sin(5x)</span>, <span class="mono">ln(x)</span></p>
+          <div id="fn-list" class="space-y-2"></div>
+          <div class="mt-3 flex items-center justify-between">
+            <div class="row">
+              <span class="badge">Winkel</span>
+              <button id="angle-btn" class="btn ghost">Deg</button>
+            </div>
+            <div class="row">
+              <span class="badge">Raster</span>
+              <label class="row text-sm text-gray-700">
+                <input id="grid-toggle" type="checkbox" class="mr-1" checked> an
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bereich und Anzeige -->
+        <section class="panel p-4">
+          <h2 class="text-lg font-semibold text-gray-800 mb-2">Bereich</h2>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="text-sm text-gray-700">x<sub>min</sub><input id="xmin" class="ctrl mono" type="number" step="any" value="-10"></label>
+            <label class="text-sm text-gray-700">x<sub>max</sub><input id="xmax" class="ctrl mono" type="number" step="any" value="10"></label>
+            <label class="text-sm text-gray-700">y<sub>min</sub><input id="ymin" class="ctrl mono" type="number" step="any" value="-6"></label>
+            <label class="text-sm text-gray-700">y<sub>max</sub><input id="ymax" class="ctrl mono" type="number" step="any" value="6"></label>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <button id="autofit" class="btn secondary">Auto anpassen</button>
+            <button id="reset-view" class="btn ghost">Zurücksetzen</button>
+          </div>
+          <div class="mt-3 grid grid-cols-3 gap-2">
+            <button id="zoom-in" class="btn ghost">Zoom +</button>
+            <button id="zoom-out" class="btn ghost">Zoom −</button>
+            <button id="save-png" class="btn ghost">PNG speichern</button>
+          </div>
+          <p class="hint mt-2">Mausrad zum Zoomen. Ziehen zum Pannen. Doppelklick zentriert.</p>
+        </section>
+
+        <!-- Analyse -->
+        <section class="panel p-4">
+          <h2 class="text-lg font-semibold text-gray-800 mb-2">Analyse</h2>
+          <div class="row mb-2">
+            <label class="text-sm text-gray-700 mr-2">Aktive Funktion:</label>
+            <select id="active-fn" class="ctrl"></select>
+          </div>
+          <div class="grid grid-cols-2 gap-2 mb-2">
+            <button id="find-roots" class="btn ghost">Nullstellen</button>
+            <button id="find-intersections" class="btn ghost">Schnittpunkte</button>
+          </div>
+          <div class="row mb-2">
+            <label class="text-sm text-gray-700">Tangente bei x<sub>0</sub>:
+              <input id="tangent-x0" class="ctrl mono w-28" type="number" step="any" value="0">
+            </label>
+            <button id="draw-tangent" class="btn ghost">Tangente</button>
+          </div>
+          <div class="row">
+            <label class="row text-sm text-gray-700">
+              <input id="trace-toggle" type="checkbox" class="mr-1" checked> Spur anzeigen
+            </label>
+          </div>
+          <div id="results" class="mt-3 text-sm text-gray-700 space-y-1"></div>
+        </section>
+      </aside>
+
+      <!-- Plot -->
+      <section class="graph-plot lg:col-span-8" aria-label="Funktionsgraph">
+        <div class="card overflow-hidden">
+          <div class="plot-status flex items-center justify-between px-4 py-3 border-b">
+            <div class="text-sm text-gray-600">
+              Position: <span id="pos" class="mono">x=–, y=–</span>
+            </div>
+            <div id="legend" class="flex items-center gap-3 text-sm"></div>
+          </div>
+          <div class="relative">
+            <canvas id="canvas" class="w-full" style="display:block; aspect-ratio: 16/10;"></canvas>
+            <!-- Crosshair -->
+            <div id="crosshair-x" class="absolute top-0 bottom-0 w-px bg-gray-300 pointer-events-none" style="display:none"></div>
+            <div id="crosshair-y" class="absolute left-0 right-0 h-px bg-gray-300 pointer-events-none" style="display:none"></div>
+            <!-- Trace dots go here -->
+            <div id="trace-layer" class="pointer-events-none absolute inset-0"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="text-sm text-gray-500 mt-6">
+      Tipp: Erlaubte Funktionen: <span class="mono">sin, cos, tan, asin, acos, atan, sinh, cosh, tanh, ln, log, exp, sqrt, cbrt, abs, floor, ceil, pow(a,b), mod(a,b), rand()</span>. Konstanten: <span class="mono">pi, e</span>. Operator <span class="mono">^</span> ist Potenz.
+    </div>
+<section class="panel p-4 mt-6">
+  <h2 class="text-lg font-semibold text-gray-800">Über diesen Grafikrechner</h2>
+  <p class="text-gray-700 mt-2">
+    Berechnung clientseitig in JavaScript. Winkelmodus Deg/Rad. Ableitungen numerisch mit zentrierter Differenz,
+    Nullstellen per Bisektion, Schnittpunkte als Nullstellen der Differenz. Samples pro Plot werden an die Breite angepasst.
+  </p>
+  <ul class="list-disc list-inside text-gray-700 mt-2">
+    <li>Genauigkeit: numerisch, bei steilen Sprüngen kann es zu Artefakten kommen.</li>
+    <li>Domänen: <code class="mono">ln(x)</code> nur für <code class="mono">x&gt;0</code>, Division durch 0 ist ungültig.</li>
+    <li>Datenschutz: keine Serverübertragung. Alles läuft lokal im Browser.</li>
+  </ul>
+  <p class="text-sm text-gray-500 mt-2">Version 1.0 • Zuletzt aktualisiert: <time datetime="2025-09-09">09.09.2025</time></p>
+</section>
+  <div class="text-sm text-gray-500 mt-6 text-center">
+  Herausgeber: DeinRechner • Autor: Team Mathematik & Entwicklung •
+  <a href="/Impressum.html" class="text-blue-700 hover:underline">Impressum</a> •
+  <a href="/Datenschutzrichtlinie.html" class="text-blue-700 hover:underline">Datenschutz</a>
+</div>
+
+<section class="panel p-4 mt-6" id="faq">
+  <h2 class="text-lg font-semibold text-gray-800">FAQ</h2>
+  <details class="mt-2">
+    <summary class="font-medium text-gray-800">Wie genau sind die Plots?</summary>
+    <p class="text-gray-700 mt-2">Die Kurven werden mit adaptiver Schrittweite gerendert. Ableitungen und Nullstellen sind numerisch. Bei Unstetigkeiten werden Linien segmentiert.</p>
+  </details>
+  <details class="mt-2">
+    <summary class="font-medium text-gray-800">Wer steht hinter diesem Tool?</summary>
+    <p class="text-gray-700 mt-2">DeinRechner. Kontakt im Impressum und unter „Kontakt“. Wir pflegen die Formeln gegen Standardquellen wie MDN Math und NIST DLMF.</p>
+  </details>
+  <details class="mt-2">
+    <summary class="font-medium text-gray-800">Werden Daten gesammelt?</summary>
+    <p class="text-gray-700 mt-2">Nein. Die Berechnungen laufen lokal. Falls Analytics aktiv ist, fragen wir vorher um Einwilligung.</p>
+  </details>
+</section>
+
+
+    
+<section class="section-block guide support-guide"><h2>Rechenbeispiele</h2><div class="guide-grid"><article><h3>Eine Parabel zeichnen</h3><p>Gib <code>x^2-4</code> ein und wähle einen sichtbaren x-Bereich von −5 bis 5. Der Graph schneidet die x-Achse bei −2 und 2.</p></article><article><h3>Zwei Graphen vergleichen</h3><p>Zeichne <code>x^2</code> und <code>x+2</code> in zwei Zeilen. Die Schnittpunkte liegen bei (−1 | 1) und (2 | 4).</p></article></div><h2>Passende Rechner und Hilfen</h2><div class="guide-links"><a href="/#rechner">Wissenschaftlicher Taschenrechner</a><a href="/gleichungsloeser.html">Gleichungslöser</a><a href="/Formeln.html">Formelsammlung</a></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="logo" href="/" aria-label="DeinRechner Startseite"><span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01m6 0h.01M9 16h.01m6 0h.01"/></svg></span><span>DeinRechner</span></a>
+    <nav aria-label="Rechner und Formeln"><a href="/Grafikrechner.html">Grafikrechner</a><a href="/gleichungsloeser.html">Gleichungslöser</a><a href="/Einheitenrechner.html">Einheitenrechner</a><a href="/Komplexzahlen-rechner.html">Komplexzahlen-Rechner</a><a href="/Wahrscheinlichkeitsrechner.html">Wahrscheinlichkeitsrechner</a><a href="/Formeln.html">Formelsammlung</a></nav>
+    <nav aria-label="Informationen und Rechtliches"><a href="/Autor.html">Autor</a><a href="/Barrierefreiheit.html">Barrierefreiheit</a><a href="/Datenschutzrichtlinie.html">Datenschutz</a><a href="/Impressum.html">Impressum</a><a href="/Kontakt.html">Kontakt</a><a href="/Methodik.html">Methodik und Genauigkeit</a><a href="/Nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="/Wer-sind-wir.html">Über uns</a><a href="/tastenkuerzel.html">Tastenkürzel und FAQ</a></nav>
+  </div>
+</footer>
+
+<script src="/assest/Grafikrechner.js" defer></script>
+</body>
+</html>
